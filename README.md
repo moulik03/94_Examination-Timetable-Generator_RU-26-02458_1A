@@ -122,13 +122,6 @@ from user-entered subjects, a starting date, and optional holidays. It
 does not include a graphical interface, database, room or student
 allocation, notifications, or online calendar integration.
 
-## Author
-
-**Moulik Jain**\
-B.Tech -- Computer Science and Engineering
-
-**Course:** Programming Fundamentals and Logic Building Using Python
-
 
 ## Project Mentor
 
